@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:35:15.690Z",
+  "generatedAt": "2026-12-07T15:29:44.317Z",
   "venues": {
     "mixed": {
       "name": "Hampstead Mixed Pond",
@@ -18,7 +18,7 @@
       "note": "Closed for the winter. It re-opens in spring 2027.",
       "publishedUntil": null,
       "status": "ok",
-      "checkedAt": "2026-12-06T13:35:15.690Z"
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     },
     "ladies": {
       "name": "Kenwood Ladies’ Pond",
@@ -52,7 +52,7 @@
       ],
       "publishedUntil": "2027-02-13",
       "status": "ok",
-      "checkedAt": "2026-12-06T13:35:15.690Z"
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     },
     "mens": {
       "name": "Highgate Men’s Pond",
@@ -84,7 +84,7 @@
       ],
       "publishedUntil": "2027-02-13",
       "status": "ok",
-      "checkedAt": "2026-12-06T13:35:15.690Z"
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     },
     "lido": {
       "name": "Parliament Hill Lido",
@@ -117,7 +117,7 @@
       ],
       "publishedUntil": "2027-04-30",
       "status": "ok",
-      "checkedAt": "2026-12-06T13:35:15.690Z"
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     },
     "brockwell": {
       "name": "Brockwell Lido",
@@ -136,41 +136,6 @@
         "url": "https://active.lambeth.gov.uk/locations/brockwell-lido/"
       },
       "periods": [
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-06",
-          "days": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "sessions": [
-            {
-              "name": "Lido swim",
-              "open": "08:00",
-              "close": "15:45",
-              "booking": "advised"
-            }
-          ]
-        },
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-06",
-          "days": [
-            0,
-            6
-          ],
-          "sessions": [
-            {
-              "name": "Lido swim",
-              "open": "07:30",
-              "close": "15:00",
-              "booking": "advised"
-            }
-          ]
-        },
         {
           "from": "2026-12-07",
           "to": "2026-12-13",
@@ -455,7 +420,7 @@
       "note": "Pool times are set week by week.",
       "publishedUntil": "2027-01-31",
       "status": "ok",
-      "checkedAt": "2026-12-06T13:35:15.690Z"
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     },
     "londonfields": {
       "name": "London Fields Lido",
@@ -471,27 +436,6 @@
         "url": "https://www.better.org.uk/leisure-centre/london/hackney/london-fields-lido"
       },
       "periods": [
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-06",
-          "days": [
-            0,
-            1,
-            2,
-            3,
-            4,
-            5,
-            6
-          ],
-          "sessions": [
-            {
-              "name": "Lido swim",
-              "open": "06:30",
-              "close": "21:00",
-              "booking": "advised"
-            }
-          ]
-        },
         {
           "from": "2026-12-07",
           "to": "2026-12-13",
@@ -553,12 +497,33 @@
               "booking": "advised"
             }
           ]
+        },
+        {
+          "from": "2026-12-28",
+          "to": "2027-01-03",
+          "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "sessions": [
+            {
+              "name": "Lido swim",
+              "open": "06:30",
+              "close": "21:00",
+              "booking": "advised"
+            }
+          ]
         }
       ],
       "note": "Times are published a week at a time.",
-      "publishedUntil": "2026-12-27",
+      "publishedUntil": "2027-01-03",
       "status": "ok",
-      "checkedAt": "2026-12-06T13:35:15.690Z"
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     },
     "oasis": {
       "name": "Oasis Outdoor Pool",
@@ -577,41 +542,6 @@
         "url": "https://www.better.org.uk/leisure-centre/london/camden/oasis-sports-centre"
       },
       "periods": [
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-06",
-          "days": [
-            1,
-            2,
-            3,
-            4,
-            5
-          ],
-          "sessions": [
-            {
-              "name": "Outdoor pool swim",
-              "open": "06:30",
-              "close": "21:00",
-              "booking": "advised"
-            }
-          ]
-        },
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-06",
-          "days": [
-            0,
-            6
-          ],
-          "sessions": [
-            {
-              "name": "Outdoor pool swim",
-              "open": "09:30",
-              "close": "17:30",
-              "booking": "advised"
-            }
-          ]
-        },
         {
           "from": "2026-12-07",
           "to": "2026-12-13",
@@ -757,12 +687,75 @@
               "booking": "advised"
             }
           ]
+        },
+        {
+          "from": "2026-12-28",
+          "to": "2027-01-03",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "sessions": [
+            {
+              "name": "Outdoor pool swim",
+              "open": "07:00",
+              "close": "18:00",
+              "booking": "advised"
+            }
+          ]
+        },
+        {
+          "from": "2026-12-28",
+          "to": "2027-01-03",
+          "days": [
+            4
+          ],
+          "sessions": [
+            {
+              "name": "Outdoor pool swim",
+              "open": "08:00",
+              "close": "16:00",
+              "booking": "advised"
+            }
+          ]
+        },
+        {
+          "from": "2026-12-28",
+          "to": "2027-01-03",
+          "days": [
+            5
+          ],
+          "sessions": [
+            {
+              "name": "Outdoor pool swim",
+              "open": "09:00",
+              "close": "12:00",
+              "booking": "advised"
+            }
+          ]
+        },
+        {
+          "from": "2026-12-28",
+          "to": "2027-01-03",
+          "days": [
+            0,
+            6
+          ],
+          "sessions": [
+            {
+              "name": "Outdoor pool swim",
+              "open": "09:30",
+              "close": "17:30",
+              "booking": "advised"
+            }
+          ]
         }
       ],
       "note": "Times are published a week at a time.",
-      "publishedUntil": "2026-12-27",
+      "publishedUntil": "2027-01-03",
       "status": "ok",
-      "checkedAt": "2026-12-06T13:35:15.690Z"
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     },
     "parkroad": {
       "name": "Park Road Lido",
@@ -903,7 +896,7 @@
       "note": "Closed for winter. Available on weekends from mid-May, and daily from June to mid-September.",
       "publishedUntil": null,
       "status": "ok",
-      "checkedAt": "2026-12-06T13:35:15.690Z"
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     },
     "charlton": {
       "name": "Charlton Lido",
@@ -922,55 +915,6 @@
         "url": "https://www.better.org.uk/leisure-centre/london/greenwich/charlton-lido"
       },
       "periods": [
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-06",
-          "days": [
-            1,
-            2,
-            3,
-            4
-          ],
-          "sessions": [
-            {
-              "name": "Outdoor pool swim",
-              "open": "06:30",
-              "close": "21:00",
-              "booking": "advised"
-            }
-          ]
-        },
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-06",
-          "days": [
-            5
-          ],
-          "sessions": [
-            {
-              "name": "Outdoor pool swim",
-              "open": "06:30",
-              "close": "20:00",
-              "booking": "advised"
-            }
-          ]
-        },
-        {
-          "from": "2026-11-30",
-          "to": "2026-12-06",
-          "days": [
-            0,
-            6
-          ],
-          "sessions": [
-            {
-              "name": "Outdoor pool swim",
-              "open": "08:00",
-              "close": "16:00",
-              "booking": "advised"
-            }
-          ]
-        },
         {
           "from": "2026-12-07",
           "to": "2026-12-13",
@@ -1129,12 +1073,75 @@
               "booking": "advised"
             }
           ]
+        },
+        {
+          "from": "2026-12-28",
+          "to": "2027-01-03",
+          "days": [
+            1,
+            2,
+            3
+          ],
+          "sessions": [
+            {
+              "name": "Outdoor pool swim",
+              "open": "08:00",
+              "close": "16:00",
+              "booking": "advised"
+            }
+          ]
+        },
+        {
+          "from": "2026-12-28",
+          "to": "2027-01-03",
+          "days": [
+            4
+          ],
+          "sessions": [
+            {
+              "name": "Outdoor pool swim",
+              "open": "08:00",
+              "close": "15:00",
+              "booking": "advised"
+            }
+          ]
+        },
+        {
+          "from": "2026-12-28",
+          "to": "2027-01-03",
+          "days": [
+            5
+          ],
+          "sessions": [
+            {
+              "name": "Outdoor pool swim",
+              "open": "10:00",
+              "close": "14:00",
+              "booking": "advised"
+            }
+          ]
+        },
+        {
+          "from": "2026-12-28",
+          "to": "2027-01-03",
+          "days": [
+            0,
+            6
+          ],
+          "sessions": [
+            {
+              "name": "Outdoor pool swim",
+              "open": "08:00",
+              "close": "16:00",
+              "booking": "advised"
+            }
+          ]
         }
       ],
       "note": "Times are published a week at a time.",
-      "publishedUntil": "2026-12-27",
+      "publishedUntil": "2027-01-03",
       "status": "ok",
-      "checkedAt": "2026-12-06T13:35:15.690Z"
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     },
     "hampton": {
       "name": "Hampton Pool",
@@ -1154,8 +1161,8 @@
       },
       "periods": [
         {
-          "from": "2026-12-05",
-          "to": "2027-01-30",
+          "from": "2026-12-07",
+          "to": "2027-02-01",
           "days": [
             0
           ],
@@ -1169,8 +1176,8 @@
           ]
         },
         {
-          "from": "2026-12-05",
-          "to": "2027-01-30",
+          "from": "2026-12-07",
+          "to": "2027-02-01",
           "days": [
             1
           ],
@@ -1190,8 +1197,8 @@
           ]
         },
         {
-          "from": "2026-12-05",
-          "to": "2027-01-30",
+          "from": "2026-12-07",
+          "to": "2027-02-01",
           "days": [
             2
           ],
@@ -1211,8 +1218,8 @@
           ]
         },
         {
-          "from": "2026-12-05",
-          "to": "2027-01-30",
+          "from": "2026-12-07",
+          "to": "2027-02-01",
           "days": [
             3
           ],
@@ -1232,8 +1239,8 @@
           ]
         },
         {
-          "from": "2026-12-05",
-          "to": "2027-01-30",
+          "from": "2026-12-07",
+          "to": "2027-02-01",
           "days": [
             4
           ],
@@ -1253,8 +1260,8 @@
           ]
         },
         {
-          "from": "2026-12-05",
-          "to": "2027-01-30",
+          "from": "2026-12-07",
+          "to": "2027-02-01",
           "days": [
             5
           ],
@@ -1274,8 +1281,8 @@
           ]
         },
         {
-          "from": "2026-12-05",
-          "to": "2027-01-30",
+          "from": "2026-12-07",
+          "to": "2027-02-01",
           "days": [
             6
           ],
@@ -1290,10 +1297,9 @@
         }
       ],
       "note": "The timetable can change at short notice - check the Hampton Pool website for one-off closures.",
-      "publishedUntil": "2027-01-30",
-      "status": "stale",
-      "checkedAt": "2026-12-05T13:25:21.881Z",
-      "error": "couldn't find the swimming timetable"
+      "publishedUntil": "2027-02-01",
+      "status": "ok",
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     },
     "finchley": {
       "name": "Finchley Lido",
@@ -1314,7 +1320,7 @@
       "note": "Closed for the season. The lido opens in the summer, on dry days of 22°C or more.",
       "publishedUntil": null,
       "status": "ok",
-      "checkedAt": "2026-12-06T13:35:15.690Z"
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     },
     "beckenham": {
       "name": "Beckenham Place Park Lake",
@@ -1337,7 +1343,7 @@
       "periods": [
         {
           "from": "2026-11-15",
-          "to": "2027-01-31",
+          "to": "2027-02-01",
           "days": [
             0
           ],
@@ -1352,7 +1358,7 @@
         },
         {
           "from": "2026-11-15",
-          "to": "2027-01-31",
+          "to": "2027-02-01",
           "days": [
             1
           ],
@@ -1367,7 +1373,7 @@
         },
         {
           "from": "2026-11-15",
-          "to": "2027-01-31",
+          "to": "2027-02-01",
           "days": [
             3
           ],
@@ -1382,7 +1388,7 @@
         },
         {
           "from": "2026-11-15",
-          "to": "2027-01-31",
+          "to": "2027-02-01",
           "days": [
             5
           ],
@@ -1397,7 +1403,7 @@
         },
         {
           "from": "2026-11-15",
-          "to": "2027-01-31",
+          "to": "2027-02-01",
           "days": [
             6
           ],
@@ -1412,9 +1418,9 @@
         }
       ],
       "note": "Swims must be booked in advance with PTP Coaching. Hours change with the seasons.",
-      "publishedUntil": "2027-01-31",
+      "publishedUntil": "2027-02-01",
       "status": "ok",
-      "checkedAt": "2026-12-06T13:35:15.690Z"
+      "checkedAt": "2026-12-07T15:29:44.317Z"
     }
   }
 }
