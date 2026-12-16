@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T00:26:22.801Z",
+  "generatedAt": "2026-12-16T15:26:21.295Z",
   "venues": {
     "mixed": {
       "name": "Hampstead Mixed Pond",
@@ -18,7 +18,7 @@
       "note": "Closed for the winter. It re-opens in spring 2027.",
       "publishedUntil": null,
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "ladies": {
       "name": "Kenwood Ladies’ Pond",
@@ -52,7 +52,7 @@
       ],
       "publishedUntil": "2027-02-13",
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "mens": {
       "name": "Highgate Men’s Pond",
@@ -84,7 +84,7 @@
       ],
       "publishedUntil": "2027-02-13",
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "lido": {
       "name": "Parliament Hill Lido",
@@ -117,7 +117,7 @@
       ],
       "publishedUntil": "2027-04-30",
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "brockwell": {
       "name": "Brockwell Lido",
@@ -385,7 +385,7 @@
       "note": "Pool times are set week by week.",
       "publishedUntil": "2027-01-31",
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "londonfields": {
       "name": "London Fields Lido",
@@ -586,7 +586,7 @@
       "note": "Times are published a week at a time.",
       "publishedUntil": "2027-01-10",
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "oasis": {
       "name": "Oasis Outdoor Pool",
@@ -818,7 +818,7 @@
       "note": "Times are published a week at a time.",
       "publishedUntil": "2027-01-10",
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "parkroad": {
       "name": "Park Road Lido",
@@ -915,7 +915,7 @@
       "note": "Weather permitting - the lido can close at short notice.",
       "publishedUntil": "2027-02-10",
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "tooting": {
       "name": "Tooting Bec Lido",
@@ -937,7 +937,7 @@
       "publishedUntil": null,
       "status": "stale",
       "checkedAt": "2026-11-03T00:09:58.567Z",
-      "error": "https://slsc.org.uk/opening-times/ answered HTTP 403"
+      "error": "https://slsc.org.uk/opening-times/ unreachable ([Errno 104] Connection reset by peer)"
     },
     "serpentine": {
       "name": "Serpentine Lido",
@@ -958,7 +958,7 @@
       "note": "Closed for winter. Available on weekends from mid-May, and daily from June to mid-September.",
       "publishedUntil": null,
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "charlton": {
       "name": "Charlton Lido",
@@ -1203,7 +1203,7 @@
       "note": "Times are published a week at a time.",
       "publishedUntil": "2027-01-10",
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "hampton": {
       "name": "Hampton Pool",
@@ -1361,7 +1361,7 @@
       "note": "The timetable can change at short notice - check the Hampton Pool website for one-off closures.",
       "publishedUntil": "2027-02-10",
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "finchley": {
       "name": "Finchley Lido",
@@ -1382,7 +1382,7 @@
       "note": "Closed for the season. The lido opens in the summer, on dry days of 22°C or more.",
       "publishedUntil": null,
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     },
     "beckenham": {
       "name": "Beckenham Place Park Lake",
@@ -1482,7 +1482,7 @@
       "note": "Swims must be booked in advance with PTP Coaching. Hours change with the seasons.",
       "publishedUntil": "2027-02-10",
       "status": "ok",
-      "checkedAt": "2026-12-16T00:26:22.801Z"
+      "checkedAt": "2026-12-16T15:26:21.295Z"
     }
   }
 }
